@@ -1,7 +1,11 @@
 brews:
   - node
+  - gh
+  - railway
 casks:
   - whatsapp
   - claude-code
   - chatgpt
   - spotify
+  - stablyai/orca/orca
+  - beadbox/cask/beadbox
