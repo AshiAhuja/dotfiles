@@ -2,6 +2,7 @@ brews:
   - node
   - gh
   - railway
+  - beads
 casks:
   - whatsapp
   - claude-code
